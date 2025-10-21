@@ -1,0 +1,35 @@
+/* Container principal do rodapé */
+.footer-container {
+    background-color: #1a1a1a; /* Mesma cor de fundo do header para consistência */
+    padding: 30px 20px; /* Espaçamento interno */
+    text-align: center; /* Centraliza todo o conteúdo */
+    border-top: 1px solid #2a2a2a; /* Linha sutil no topo para separar do conteúdo */
+    margin-top: 60px; /* Margem no topo para não ficar colado na seção de features */
+}
+
+/* Container dos links de redes sociais */
+.social-links {
+    margin-bottom: 20px; /* Espaço entre os ícones e o texto de copyright */
+}
+
+/* Estilo para cada link/ícone */
+.social-links a {
+    color: #a0a0a0; /* Cor padrão para os ícones (cinza claro) */
+    font-size: 28px; /* Tamanho dos ícones */
+    margin: 0 15px; /* Espaçamento horizontal entre os ícones */
+    transition: color 0.3s ease, transform 0.3s ease; /* Animação suave */
+    display: inline-block; /* Necessário para o transform funcionar corretamente */
+}
+
+/* Efeito ao passar o mouse sobre os ícones */
+.social-links a:hover {
+    color: #00aaff; /* Muda a cor para o azul de destaque */
+    transform: scale(1.2) translateY(-3px); /* Aumenta o tamanho e levanta um pouco */
+}
+
+/* Estilo para o texto de copyright na parte inferior */
+.footer-bottom p {
+    margin: 0;
+    color: #777777; /* Cor mais escura e sutil para o texto */
+    font-size: 14px;
+}

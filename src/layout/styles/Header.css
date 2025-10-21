@@ -1,0 +1,52 @@
+
+
+/* Container principal do cabeçalho */
+.header-container {
+    display: flex; /* Ativa o layout flexível, que alinha os itens em linha */
+    justify-content: space-between; /* Empurra o logo para um lado e a navegação para o outro */
+    align-items: center; /* Centraliza tudo verticalmente */
+    padding: 20px 40px; /* Espaçamento interno: 20px em cima/baixo, 40px nas laterais */
+    background-color: #1a1a1a; /* Um fundo escuro, quase preto, bem elegante */
+    border-bottom: 2px solid #00aaff; /* Uma borda inferior azul para dar um toque de cor */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra suave para destacar o header */
+}
+
+/* Estilo para o seu nome (o logo) */
+.logo a {
+    color: #ffffff; /* Cor branca para o texto */
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+    font-size: 28px; /* Tamanho da fonte maior para destaque */
+    font-weight: 700; /* Fonte mais "forte" (bold) */
+    text-transform: uppercase; /* Deixa o texto em maiúsculas */
+    letter-spacing: 1.5px; /* Pequeno espaçamento entre as letras */
+}
+
+/* Container da lista de links */
+.nav-links {
+    list-style: none; /* Remove as bolinhas da lista */
+    display: flex; /* Alinha os links (YouTube, Instagram, etc.) em linha */
+    margin: 0;
+    padding: 0;
+}
+
+/* Itens da lista (<li>) */
+.nav-links li {
+    margin-left: 25px; /* Cria um espaçamento à esquerda de cada item */
+}
+
+/* Estilo para os links de navegação */
+.nav-links a {
+    color: #dddddd; /* Um branco um pouco mais suave que o do logo */
+    text-decoration: none; /* Remove o sublinhado */
+    font-size: 16px;
+    font-weight: 500;
+    padding-bottom: 5px; /* Espaço abaixo do texto para a animação da borda */
+    border-bottom: 2px solid transparent; /* Borda inferior invisível por padrão */
+    transition: all 0.3s ease; /* Animação suave para todas as propriedades */
+}
+
+/* Efeito ao passar o mouse sobre os links */
+.nav-links a:hover {
+    color: #00aaff; /* Muda a cor do texto para o mesmo azul da borda do header */
+    border-bottom-color: #00aaff; /* A borda inferior se torna visível com a cor azul */
+}
