@@ -1,10 +1,11 @@
-
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 /* Container principal do cabeçalho */
 .header-container {
     display: flex; /* Ativa o layout flexível, que alinha os itens em linha */
     justify-content: space-between; /* Empurra o logo para um lado e a navegação para o outro */
     align-items: center; /* Centraliza tudo verticalmente */
+    font-family: 'Montserrat', sans-serif;
     padding: 20px 40px; /* Espaçamento interno: 20px em cima/baixo, 40px nas laterais */
     background-color: #1a1a1a; /* Um fundo escuro, quase preto, bem elegante */
     border-bottom: 2px solid #00aaff; /* Uma borda inferior azul para dar um toque de cor */
